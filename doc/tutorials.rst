@@ -99,9 +99,10 @@ the action that robot arm controllers use, and press ``+``. Open its ``Action Go
 
 ``trajectory`` is a ``trajectory_msgs/JointTrajectory``: click its arrow to see its fields,
 or select it and choose ``View Text`` in the right click menu to see its definition.
-``path_tolerance`` is an array of messages, ``sequence<control_msgs/JointTolerance>``: it can't be opened.
+``path_tolerance`` is an array of messages, ``sequence<control_msgs/JointTolerance>``: it can't be opened,
+but ``View Text`` on it shows the fields of ``control_msgs/JointTolerance``.
 
 If ``control_msgs`` is not in the list, install it with ``sudo apt install ros-rolling-control-msgs``, and restart ``rqt_action``.
 
-To remove an action from the tree, select its ``Action Goal``, ``Action Result`` and ``Action Feedback`` rows one by one,
-and choose ``Remove message`` in the right click menu.
+To remove an action from the tree, select any of its rows, and choose ``Remove message`` in the right click menu:
+its ``Action Goal``, ``Action Result`` and ``Action Feedback`` are removed.
