@@ -49,7 +49,7 @@ Three rows appear. Click the arrow of each one to see its fields:
 * The result has ``delta``: how much the turtle turned.
 * The feedback has ``remaining``: how much it still has to turn.
 
-Their type is ``float``: ``float32`` in the ``.action`` file.
+Their type is ``float32``, as in the ``.action`` file.
 
 Click ``Action Goal``, then right click it, and choose ``View Text``:
 
