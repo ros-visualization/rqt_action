@@ -78,7 +78,6 @@ The added actions are not saved: ``rqt_action`` starts empty.
   ``float theta`` instead of ``float32 theta``.
   ``ros2 interface show turtlesim_msgs/action/RotateAbsolute`` shows the original definition.
 * The actions of a package are not sorted, and their order changes from one run to the other.
-* The first list is labeled ``Message:``, not ``Action:``.
 * ``rqt_action`` needs ``get_message_constants_from_class()`` of ``rqt_py_common``, added by
   `rqt#371 <https://github.com/ros-visualization/rqt/pull/371>`_ after the release 2.0.5 of ``rqt``.
   With an older ``rqt_py_common``, the plugin doesn't load: ``ImportError: cannot import name 'get_message_constants_from_class'``.

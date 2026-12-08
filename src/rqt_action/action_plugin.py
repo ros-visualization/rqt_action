@@ -43,6 +43,7 @@ class ActionPlugin(Plugin):
         self.setObjectName('Action')
         self._widget = MessagesWidget(ACTION_MODE)
         self._widget.setWindowTitle('Action Type Browser')
+        self._widget.type_label.setText('Action:')
         if context.serial_number() > 1:
             self._widget.setWindowTitle(self._widget.windowTitle() +
                                         (f' ({context.serial_number()})'))
