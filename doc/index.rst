@@ -38,7 +38,7 @@ Follow :doc:`tutorials` to find the goal of the turtlesim action, and send it.
 --------------------------
 
 * The first list has the packages that define actions, in alphabetical order.
-* The second list has the actions of the chosen package.
+* The second list has the actions of the chosen package, in alphabetical order.
 * ``+`` adds the chosen action at the bottom of the tree, as three rows: ``Action Goal``, ``Action Result`` and ``Action Feedback``.
   Several actions can be added.
 
@@ -57,9 +57,11 @@ Right click a selected row for more actions:
 
   * on ``Action Goal``, ``Action Result`` or ``Action Feedback``: the whole action, with ``---`` between the goal, the result and the feedback;
   * on a nested message, like ``trajectory_msgs/JointTrajectory``: that message;
-  * on a field with a basic type, like ``float``: only the type.
+  * on a field with a basic type, like ``float``: only the type;
+  * on an array of messages, like ``sequence<control_msgs/JointTolerance>``: the message, here ``control_msgs/JointTolerance``.
 
-* ``Remove message`` removes the row, with its fields. Only top level rows can be removed: see :ref:`Known issues`.
+* ``Remove message`` removes the action of the selected row: its ``Action Goal``, ``Action Result`` and ``Action Feedback``,
+  even if a field is selected.
 
 Select the row first, with a left click: the right click doesn't change the selection, and without a selection it shows no menu.
 
@@ -70,14 +72,9 @@ The added actions are not saved: ``rqt_action`` starts empty.
 3. Known issues
 ---------------
 
-* ``Remove message`` on a field removes the top level row with the same position instead:
-  on the field ``delta`` of ``Action Result``, the first one inside it, it removes ``Action Goal``, the first top level row.
-* ``View Text`` on an array of messages, like ``sequence<control_msgs/JointTolerance>``, does nothing,
-  and prints ``ModuleNotFoundError: No module named 'sequence<control_msgs'`` in the terminal.
 * The text of ``View Text``, like the ``Type`` column, shows ``float32`` as ``float`` and ``float64`` as ``double``:
   ``float theta`` instead of ``float32 theta``.
   ``ros2 interface show turtlesim_msgs/action/RotateAbsolute`` shows the original definition.
-* The actions of a package are not sorted, and their order changes from one run to the other.
 * The first list is labeled ``Message:``, not ``Action:``.
 * ``rqt_action`` needs ``get_message_constants_from_class()`` of ``rqt_py_common``, added by
   `rqt#371 <https://github.com/ros-visualization/rqt/pull/371>`_ after the release 2.0.5 of ``rqt``.
