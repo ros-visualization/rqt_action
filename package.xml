@@ -23,6 +23,7 @@
   <author email="mikael@osrfoundation.org">Mikael Arguedas</author>
 
   <exec_depend>rclpy</exec_depend>
+  <exec_depend>qt_gui</exec_depend>
   <exec_depend>rqt_msg</exec_depend>
   <exec_depend version_gte="0.2.19">python_qt_binding</exec_depend>
   <exec_depend>rqt_gui</exec_depend>
