@@ -22,24 +22,14 @@
   <author email="mabel@openrobotics.org">Mabel Zhang</author>
   <author email="mikael@osrfoundation.org">Mikael Arguedas</author>
 
-<<<<<<< HEAD
   <exec_depend>rclpy</exec_depend>
-=======
   <exec_depend>qt_gui</exec_depend>
->>>>>>> b0413c5 (Added missing deps and python3 improvements (#23))
   <exec_depend>rqt_msg</exec_depend>
   <exec_depend version_gte="0.2.19">python_qt_binding</exec_depend>
   <exec_depend>rqt_gui</exec_depend>
   <exec_depend>rqt_gui_py</exec_depend>
   <exec_depend>rqt_py_common</exec_depend>
 
-<<<<<<< HEAD
-=======
-  <test_depend>ament_flake8</test_depend>
-  <test_depend>ament_xmllint</test_depend>
-  <test_depend>python3-pytest</test_depend>
-
->>>>>>> b0413c5 (Added missing deps and python3 improvements (#23))
   <export>
     <build_type>ament_python</build_type>
     <rqt_gui plugin="${prefix}/plugin.xml"/>
