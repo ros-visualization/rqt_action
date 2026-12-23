@@ -2,8 +2,8 @@
 Changelog for package rqt_action
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+3.0.2 (2026-12-23)
+------------------
 * Label the list of the actions Action: (`#25 <https://github.com/ros-visualization/rqt_action/issues/25>`_)
   Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com>
 * Add rosdoc2 documentation (`#24 <https://github.com/ros-visualization/rqt_action/issues/24>`_)
