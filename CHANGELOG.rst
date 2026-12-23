@@ -2,6 +2,16 @@
 Changelog for package rqt_action
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+* Label the list of the actions Action: (`#25 <https://github.com/ros-visualization/rqt_action/issues/25>`_)
+  Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com>
+* Add rosdoc2 documentation (`#24 <https://github.com/ros-visualization/rqt_action/issues/24>`_)
+  Usage guide, tutorial with turtlesim's rotate_absolute action,
+  screenshots, and the known issues.
+  Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com>
+* Contributors: Alejandro Hernández Cordero
+
 3.0.1 (2026-10-22)
 ------------------
 * Added missing deps and python3 improvements (`#23 <https://github.com/ros-visualization/rqt_action/issues/23>`_)
